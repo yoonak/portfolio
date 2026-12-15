@@ -4,7 +4,7 @@ import './footer.css'
 export default function Footer() {
     return (
         <footer>
-            <div>© 2022 Yoona Kim</div>
+            <div>© 2026 Yoona Kim</div>
         </footer>
     )
 }

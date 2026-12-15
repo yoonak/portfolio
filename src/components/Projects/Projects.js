@@ -35,7 +35,7 @@ export default function Projects() {
                 <label className="section_title">PROJECTS</label>
                 <div className="section_text">
                     Here are the projects I have worked on.
-                    Also you can find more on my<a href="https://github.com/kim00432" className="my_github">GitHub</a>.
+                    {/* Also you can find more on my<a href="https://github.com/kim00432" className="my_github">GitHub</a>. */}
                 </div>
             </div>
             <div className="category_buttons_container">
@@ -52,7 +52,7 @@ export default function Projects() {
                     <div className="project_info">
                         <div className="project_title">{item.title}</div>
                         <div className="project_card_header">
-                            <div className="project_links">
+                            {/* <div className="project_links">
                                     {item.demo && 
                                     <a className="project_link link_button" href={item.demo}>
                                             <FaGlobe className="project_link_icon" />
@@ -64,7 +64,7 @@ export default function Projects() {
                                             <FaGithub className="project_link_icon"/>
                                             <span className="project_link_title">GITHUB</span>
                                     </a>}
-                            </div>
+                            </div> */}
                             <div className="project_techs">
                                     {item.techs.map((tech, index)=> {
                                         return <label className="project_tech" key={index}>{tech}</label>
@@ -74,7 +74,7 @@ export default function Projects() {
                         <div className="project_description">{item.description}</div>
                         {item.view === "upCare" &&
                         <div> 
-                            <div onClick={toggleModal} className="btn-modal">View Details</div>
+                            {/* <div onClick={toggleModal} className="btn-modal">View Details</div> */}
 
                         {modal && (
                                 <div className="modal">

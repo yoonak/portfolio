@@ -31,10 +31,10 @@ export default function Header() {
                     <a href="https://yoona.hashnode.dev/" target="_blank" rel="noreferrer" className='socialMedia_link'><SiHashnode /></a>
                 </li> */}
                 <li> 
-                    <a href="https://github.com/kim00432" target="_blank" rel="noreferrer" className='socialMedia_link'><FaGithub /></a>
+                    <a href="https://github.com/yoonak" target="_blank" rel="noreferrer" className='socialMedia_link'><FaGithub /></a>
                 </li>
                 <li>
-                    <a href="https://www.linkedin.com/in/itsyoona" target="_blank" rel="noreferrer" className='socialMedia_link'><FaLinkedin /></a>
+                    <a href="https://www.linkedin.com/in/yoonak-dev" target="_blank" rel="noreferrer" className='socialMedia_link'><FaLinkedin /></a>
                 </li>
             </ul>
         </div>
